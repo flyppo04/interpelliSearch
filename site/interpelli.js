@@ -1,6 +1,539 @@
 window.INTERPELLI = {
- "aggiornato": "2026-11-28T15:49:15+00:00",
+ "aggiornato": "2026-11-28T21:45:34+00:00",
  "avvisi": [
+  {
+   "titolo": "Interpello A040",
+   "classi": [
+    "A040"
+   ],
+   "url": "https://www.iccarraraepaesiamonte.it/interpello-cl-di…-ed-elettroniche/",
+   "data": null,
+   "scadenza": null,
+   "fonte": "IC Carrara e Paesi a Monte",
+   "provincia": "MS",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello BC02",
+   "classi": [
+    "BC02"
+   ],
+   "url": "https://www.iccarraraepaesiamonte.it/iis-p-rossi-inte…6-27-su-cdc-bc02/",
+   "data": null,
+   "scadenza": null,
+   "fonte": "IC Carrara e Paesi a Monte",
+   "provincia": "MS",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AM56",
+   "classi": [
+    "AM56"
+   ],
+   "url": "https://www.iccarraraepaesiamonte.it/i-c-staffetti-ma…lla-scuola-secon/",
+   "data": null,
+   "scadenza": null,
+   "fonte": "IC Carrara e Paesi a Monte",
+   "provincia": "MS",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A040",
+   "classi": [
+    "A040"
+   ],
+   "url": "https://www.iccarraraepaesiamonte.it/?p=6279&preview=true",
+   "data": null,
+   "scadenza": null,
+   "fonte": "IC Carrara e Paesi a Monte",
+   "provincia": "MS",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.iccarraraepaesiamonte.it/albo-sindacale/i-c-gandhi-interpello-supplenza-eeee-posto-comune/",
+   "data": null,
+   "scadenza": null,
+   "fonte": "IC Carrara e Paesi a Monte",
+   "provincia": "MS",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.iccarraraepaesiamonte.it/albo-sindacale/i-c-massa-3-interpello-per-supplenza-breve-infanzia/",
+   "data": null,
+   "scadenza": null,
+   "fonte": "IC Carrara e Paesi a Monte",
+   "provincia": "MS",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AH56",
+   "classi": [
+    "AH56"
+   ],
+   "url": "https://www.ust.fi.it/?p=9410",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ust.fi.it/?p=9407",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ust.fi.it/?p=9404",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA, ADAA",
+   "classi": [
+    "AAAA",
+    "ADAA"
+   ],
+   "url": "https://www.ust.fi.it/?p=9399",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30401",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE, ADEE",
+   "classi": [
+    "EEEE",
+    "ADEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30397",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30385",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A021",
+   "classi": [
+    "A021"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30377",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17522",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AS2B",
+   "classi": [
+    "AS2B"
+   ],
+   "url": "https://www.uspsi.it/?p=13803",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Siena - docenti",
+   "provincia": "SI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni/5747",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "USP Grosseto",
+   "provincia": "GR",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A027",
+   "classi": [
+    "A027"
+   ],
+   "url": "https://www.isisforesi.edu.it/?p=6782",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "ISIS Foresi (Portoferraio)",
+   "provincia": "LI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A042",
+   "classi": [
+    "A042"
+   ],
+   "url": "https://www.portaleargo.it/albopretorio/online/#/dettaglio-atto?customerCode=SG26696&id=4810450",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "Albo IIS Buontalenti-Cappellini-Orlando (Livorno)",
+   "provincia": "LI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A042",
+   "classi": [
+    "A042"
+   ],
+   "url": "https://www.portaleargo.it/albopretorio/online/#/dettaglio-atto?customerCode=SG26696&id=4810438",
+   "data": "2026-11-27",
+   "scadenza": null,
+   "fonte": "Albo IIS Buontalenti-Cappellini-Orlando (Livorno)",
+   "provincia": "LI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A040",
+   "classi": [
+    "A040"
+   ],
+   "url": "https://www.ust.fi.it/?p=9394",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ust.fi.it/?p=9391",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ust.fi.it/?p=9388",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ust.fi.it/?p=9379",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30373",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A026, A020",
+   "classi": [
+    "A026",
+    "A020"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30369",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello classe non indicata",
+   "classi": [
+    "classe non indicata"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30365",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17516",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17513",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE, AAAA",
+   "classi": [
+    "EEEE",
+    "AAAA"
+   ],
+   "url": "https://www.uspsi.it/?p=13783",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Siena - docenti",
+   "provincia": "SI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni/5746",
+   "data": "2026-11-26",
+   "scadenza": null,
+   "fonte": "USP Grosseto",
+   "provincia": "GR",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.usp-pi.it/?p=16687",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Pisa",
+   "provincia": "PI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ust.fi.it/?p=9371",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ust.fi.it/?p=9368",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ust.fi.it/?p=9363",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE, ADEE",
+   "classi": [
+    "EEEE",
+    "ADEE"
+   ],
+   "url": "https://www.ust.fi.it/?p=9360",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A040",
+   "classi": [
+    "A040"
+   ],
+   "url": "https://www.ust.fi.it/?p=9355",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello ADAA",
+   "classi": [
+    "ADAA"
+   ],
+   "url": "https://www.ust.fi.it/?p=9352",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30356",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A040",
+   "classi": [
+    "A040"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17506",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AM2D",
+   "classi": [
+    "AM2D"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17503",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.uspsi.it/?p=13771",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Siena - docenti",
+   "provincia": "SI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AS2B",
+   "classi": [
+    "AS2B"
+   ],
+   "url": "https://www.uspsi.it/?p=13766",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Siena - docenti",
+   "provincia": "SI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.uspsi.it/?p=13761",
+   "data": "2026-11-25",
+   "scadenza": null,
+   "fonte": "USP Siena - docenti",
+   "provincia": "SI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
   {
    "titolo": "Interpello A041",
    "url": "https://www.ustms.it/?p=9141",
@@ -9,6 +542,187 @@ window.INTERPELLI = {
    "fonte": "USP Massa Carrara",
    "provincia": "MS",
    "visto_il": "2026-11-26T17:44:04+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.usp-pi.it/?p=16683",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Pisa",
+   "provincia": "PI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello classe non indicata",
+   "classi": [
+    "classe non indicata"
+   ],
+   "url": "https://www.usp-pi.it/?p=16681",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Pisa",
+   "provincia": "PI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE, AAAA",
+   "classi": [
+    "EEEE",
+    "AAAA"
+   ],
+   "url": "https://www.usp-pi.it/?p=16679",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Pisa",
+   "provincia": "PI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ust.fi.it/?p=9339",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AM2B",
+   "classi": [
+    "AM2B"
+   ],
+   "url": "https://www.ust.fi.it/?p=9335",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ust.fi.it/?p=9332",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A040",
+   "classi": [
+    "A040"
+   ],
+   "url": "https://www.ust.fi.it/?p=9329",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello classe non indicata",
+   "classi": [
+    "classe non indicata"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30351",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30341",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17500",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17497",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.uspsi.it/?p=13752",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Siena - docenti",
+   "provincia": "SI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni/5742",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Grosseto",
+   "provincia": "GR",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni/5741",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Grosseto",
+   "provincia": "GR",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni/5740",
+   "data": "2026-11-24",
+   "scadenza": null,
+   "fonte": "USP Grosseto",
+   "provincia": "GR",
+   "visto_il": "2026-11-28T21:45:34+00:00"
   },
   {
    "titolo": "Interpello A041",
@@ -38,6 +752,139 @@ window.INTERPELLI = {
    "visto_il": "2026-11-28T13:24:57+00:00"
   },
   {
+   "titolo": "Interpello EEEE, ADEE",
+   "classi": [
+    "EEEE",
+    "ADEE"
+   ],
+   "url": "https://www.ust.fi.it/?p=9316",
+   "data": "2026-11-23",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A042",
+   "classi": [
+    "A042"
+   ],
+   "url": "https://www.ust.fi.it/?p=9313",
+   "data": "2026-11-23",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AB56",
+   "classi": [
+    "AB56"
+   ],
+   "url": "https://www.ust.fi.it/?p=9309",
+   "data": "2026-11-23",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A057",
+   "classi": [
+    "A057"
+   ],
+   "url": "https://www.ust.fi.it/?p=9298",
+   "data": "2026-11-23",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AB56",
+   "classi": [
+    "AB56"
+   ],
+   "url": "https://www.ust.fi.it/?p=9294",
+   "data": "2026-11-23",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ust.fi.it/?p=9285",
+   "data": "2026-11-23",
+   "scadenza": null,
+   "fonte": "USP Firenze - docenti",
+   "provincia": "FI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17494",
+   "data": "2026-11-23",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17489",
+   "data": "2026-11-23",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30305",
+   "data": "2026-11-20",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17486",
+   "data": "2026-11-20",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello classe non indicata",
+   "classi": [
+    "classe non indicata"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17479",
+   "data": "2026-11-20",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
    "titolo": "Interpello A041",
    "url": "https://www.uspsi.it/?p=13740",
    "data": "2026-11-19",
@@ -47,83 +894,225 @@ window.INTERPELLI = {
    "visto_il": "2026-11-28T13:24:57+00:00"
   },
   {
-   "titolo": "Interpello A041",
-   "url": "https://ustlucca.it/?p=14471",
-   "data": "2026-11-13",
-   "scadenza": null,
-   "fonte": "USP Lucca",
-   "provincia": "LU",
-   "visto_il": "2026-11-26T17:44:04+00:00"
-  },
-  {
-   "titolo": "Interpello A041",
-   "url": "https://ustlucca.it/?p=14456",
-   "data": "2026-11-11",
-   "scadenza": null,
-   "fonte": "USP Lucca",
-   "provincia": "LU",
-   "visto_il": "2026-11-26T17:44:04+00:00"
-  },
-  {
-   "titolo": "Interpello A041",
-   "url": "https://www.ustms.it/?p=9100",
-   "data": "2026-11-11",
-   "scadenza": null,
-   "fonte": "USP Massa Carrara",
-   "provincia": "MS",
-   "visto_il": "2026-11-26T17:44:04+00:00"
-  },
-  {
-   "titolo": "Interpello A041",
-   "url": "https://www.usp-pi.it/?p=16609",
-   "data": "2026-11-11",
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.usp-pi.it/?p=16666",
+   "data": "2026-11-19",
    "scadenza": null,
    "fonte": "USP Pisa",
    "provincia": "PI",
-   "visto_il": "2026-11-26T17:44:04+00:00"
+   "visto_il": "2026-11-28T21:45:34+00:00"
   },
   {
-   "titolo": "Interpello A041",
-   "url": "https://www.ustms.it/?p=9072",
-   "data": "2026-11-03",
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.usp-pi.it/?p=16664",
+   "data": "2026-11-19",
    "scadenza": null,
-   "fonte": "USP Massa Carrara",
-   "provincia": "MS",
-   "visto_il": "2026-11-26T17:44:04+00:00"
+   "fonte": "USP Pisa",
+   "provincia": "PI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
   },
   {
-   "titolo": "Interpello A041",
-   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3127",
-   "data": "2026-10-19",
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30302",
+   "data": "2026-11-19",
    "scadenza": null,
-   "fonte": "USP Livorno - docenti",
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A040",
+   "classi": [
+    "A040"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30298",
+   "data": "2026-11-19",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30294",
+   "data": "2026-11-19",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AS2I",
+   "classi": [
+    "AS2I"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17475",
+   "data": "2026-11-19",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.uspsi.it/?p=13743",
+   "data": "2026-11-19",
+   "scadenza": null,
+   "fonte": "USP Siena - docenti",
+   "provincia": "SI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE, ADEE",
+   "classi": [
+    "EEEE",
+    "ADEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30285",
+   "data": "2026-11-18",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30269",
+   "data": "2026-11-17",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/?p=30266",
+   "data": "2026-11-17",
+   "scadenza": null,
+   "fonte": "USP Pistoia",
+   "provincia": "PT",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello A026",
+   "classi": [
+    "A026"
+   ],
+   "url": "https://www.uspsi.it/?p=13725",
+   "data": "2026-11-17",
+   "scadenza": null,
+   "fonte": "USP Siena - docenti",
+   "provincia": "SI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello classe non indicata",
+   "classi": [
+    "classe non indicata"
+   ],
+   "url": "https://nuvola.madisoft.it/bacheca-digitale/11505/documento/LIIS01100C",
+   "data": "2026-11-17",
+   "scadenza": null,
+   "fonte": "Albo IIS Carducci-Volta-Pacinotti (Piombino)",
    "provincia": "LI",
-   "visto_il": "2026-11-26T17:44:04+00:00"
+   "visto_il": "2026-11-28T21:45:34+00:00"
   },
   {
-   "titolo": "Interpello A041",
-   "url": "https://www.portaleargo.it/albopretorio/online/#/dettaglio-atto?customerCode=SG18323&id=4658489",
-   "data": "2026-10-01",
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17443",
+   "data": "2026-11-16",
    "scadenza": null,
-   "fonte": "Albo ITIS Galilei (Livorno)",
-   "provincia": "LI",
-   "visto_il": "2026-11-28T12:48:58+00:00"
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17436",
+   "data": "2026-11-16",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello EEEE",
+   "classi": [
+    "EEEE"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17432",
+   "data": "2026-11-16",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?p=17429",
+   "data": "2026-11-16",
+   "scadenza": null,
+   "fonte": "USP Prato",
+   "provincia": "PO",
+   "visto_il": "2026-11-28T21:45:34+00:00"
+  },
+  {
+   "titolo": "Interpello AAAA",
+   "classi": [
+    "AAAA"
+   ],
+   "url": "https://www.uspsi.it/?p=13721",
+   "data": "2026-11-16",
+   "scadenza": null,
+   "fonte": "USP Siena - docenti",
+   "provincia": "SI",
+   "visto_il": "2026-11-28T21:45:34+00:00"
   }
  ],
  "fonti": [
   {
    "nome": "USP Lucca",
    "url": "https://ustlucca.it/category/interpelli/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": "ParseError: mismatched tag: line 93, column 2",
-   "errori_di_fila": 1,
+   "errori_di_fila": 2,
    "trovati": 30,
    "rotta": false
   },
   {
    "nome": "USP Massa Carrara",
    "url": "https://www.ustms.it/category/docenti/interpelli/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -132,7 +1121,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Pisa",
    "url": "https://www.usp-pi.it/category/interpelli/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -141,7 +1130,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Livorno - docenti",
    "url": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli?format=feed&type=rss",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 10,
@@ -150,7 +1139,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Livorno - ATA",
    "url": "https://www.ustli.it/usp_livorno/index.php/ata/interpelli?format=feed&type=rss",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 10,
@@ -159,7 +1148,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Firenze - docenti",
    "url": "https://www.ust.fi.it/mese/interpelli/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -168,7 +1157,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Firenze - ATA",
    "url": "https://www.ust.fi.it/mese/interpelli-ata/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 10,
@@ -177,7 +1166,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Pistoia",
    "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -186,7 +1175,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Prato",
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -195,7 +1184,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Siena - docenti",
    "url": "https://www.uspsi.it/uspsiena/interpelli-docenti/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 24,
@@ -204,7 +1193,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Siena - ATA",
    "url": "https://www.uspsi.it/uspsiena/interpelli-ata/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 8,
@@ -213,7 +1202,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Grosseto",
    "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni?format=feed&type=rss",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 9,
@@ -222,7 +1211,7 @@ window.INTERPELLI = {
   {
    "nome": "IC Carrara e Paesi a Monte",
    "url": "https://www.iccarraraepaesiamonte.it/interpelli/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 138,
@@ -231,7 +1220,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Marco Polo - Cattaneo (Cecina)",
    "url": "https://www.polocattaneo.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -240,7 +1229,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Buontalenti-Cappellini-Orlando (Livorno)",
    "url": "https://www.buontalenticappelliniorlando.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -249,7 +1238,7 @@ window.INTERPELLI = {
   {
    "nome": "ISIS Val di Cornia (Piombino)",
    "url": "https://www.isisvaldicornia.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -258,7 +1247,7 @@ window.INTERPELLI = {
   {
    "nome": "IS Niccolini-Palli (Livorno)",
    "url": "https://www.liceoniccolinipalli.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -267,7 +1256,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Vespucci-Colombo (Livorno)",
    "url": "https://www.vespuccicolombo.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -276,7 +1265,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Carducci-Volta-Pacinotti (Piombino)",
    "url": "https://carduccivoltapacinotti.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 19,
@@ -285,7 +1274,7 @@ window.INTERPELLI = {
   {
    "nome": "Liceo Enriques (Livorno)",
    "url": "https://www.liceoenriques.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 10,
@@ -294,7 +1283,7 @@ window.INTERPELLI = {
   {
    "nome": "ISIS Foresi (Portoferraio)",
    "url": "https://www.isisforesi.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -303,7 +1292,7 @@ window.INTERPELLI = {
   {
    "nome": "ITCG Cerboni (Portoferraio)",
    "url": "https://www.itcgcerboni.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -312,7 +1301,7 @@ window.INTERPELLI = {
   {
    "nome": "Liceo Fermi (Cecina)",
    "url": "https://www.fermicecina.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -321,7 +1310,7 @@ window.INTERPELLI = {
   {
    "nome": "ITIS Galilei (Livorno)",
    "url": "https://www.itisgalileilivorno.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -330,7 +1319,7 @@ window.INTERPELLI = {
   {
    "nome": "ISIS Mattei (Rosignano)",
    "url": "https://www.isismattei.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -339,7 +1328,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Marco Polo - Cattaneo (Cecina)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG21052",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 26,
@@ -348,7 +1337,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Buontalenti-Cappellini-Orlando (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG26696",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 3,
@@ -357,7 +1346,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ISIS Val di Cornia (Piombino)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG17817",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 13,
@@ -366,7 +1355,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IS Niccolini-Palli (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG20715",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 18,
@@ -375,7 +1364,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Vespucci-Colombo (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG26699",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 0,
@@ -384,7 +1373,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Carducci-Volta-Pacinotti (Piombino)",
    "url": "https://nuvola.madisoft.it/feed/LIIS01100C/rss/1",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 54,
@@ -393,7 +1382,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo Liceo Enriques (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS16711",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 6,
@@ -402,7 +1391,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ISIS Foresi (Portoferraio)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS16132",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 13,
@@ -411,7 +1400,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ITCG Cerboni (Portoferraio)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG17814",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 13,
@@ -420,7 +1409,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo Liceo Fermi (Cecina)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS16712",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 19,
@@ -429,7 +1418,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ITIS Galilei (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG18323",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 35,
@@ -438,7 +1427,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ISIS Mattei (Rosignano)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG18325",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 167,
@@ -447,7 +1436,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Cardarelli (La Spezia)",
    "url": "https://www.istitutocardarelli.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -456,7 +1445,7 @@ window.INTERPELLI = {
   {
    "nome": "Liceo Mazzini (La Spezia)",
    "url": "https://www.liceomazzini.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -465,7 +1454,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Einaudi-Chiodo (La Spezia)",
    "url": "https://www.einaudichiodo.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -474,16 +1463,16 @@ window.INTERPELLI = {
   {
    "nome": "IIS Parentucelli-Arzelà (Sarzana)",
    "url": "https://www.parentucelli-arzela.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": "ParseError: mismatched tag: line 93, column 2",
-   "errori_di_fila": 1,
+   "errori_di_fila": 2,
    "trovati": 20,
    "rotta": false
   },
   {
    "nome": "IIS Capellini-Sauro (La Spezia)",
    "url": "https://www.capellinisauro.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -492,7 +1481,7 @@ window.INTERPELLI = {
   {
    "nome": "Liceo Pacinotti (La Spezia)",
    "url": "https://www.liceopacinotti.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -501,7 +1490,7 @@ window.INTERPELLI = {
   {
    "nome": "ITE Fossati-Da Passano (La Spezia)",
    "url": "https://www.fossatidapassano.it/feed/",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 19,
@@ -510,7 +1499,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Cardarelli (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG18493",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 1,
@@ -519,7 +1508,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo Liceo Mazzini (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS17120",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 21,
@@ -528,7 +1517,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Einaudi-Chiodo (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG26033",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 16,
@@ -537,7 +1526,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Parentucelli-Arzelà (Sarzana)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG27950",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 24,
@@ -546,7 +1535,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Capellini-Sauro (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG26013",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 22,
@@ -555,7 +1544,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo Liceo Pacinotti (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS16503",
-   "ultimo_controllo": "2026-11-28T15:49:15+00:00",
+   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 14,
