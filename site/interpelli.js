@@ -1,5 +1,5 @@
 window.INTERPELLI = {
- "aggiornato": "2026-11-28T21:45:34+00:00",
+ "aggiornato": "2026-11-28T22:36:50+00:00",
  "avvisi": [
   {
    "titolo": "Interpello A040",
@@ -1103,16 +1103,16 @@ window.INTERPELLI = {
   {
    "nome": "USP Lucca",
    "url": "https://ustlucca.it/category/interpelli/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": "ParseError: mismatched tag: line 93, column 2",
-   "errori_di_fila": 2,
+   "errori_di_fila": 3,
    "trovati": 30,
-   "rotta": false
+   "rotta": true
   },
   {
    "nome": "USP Massa Carrara",
    "url": "https://www.ustms.it/category/docenti/interpelli/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -1121,7 +1121,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Pisa",
    "url": "https://www.usp-pi.it/category/interpelli/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -1130,7 +1130,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Livorno - docenti",
    "url": "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli?format=feed&type=rss",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 10,
@@ -1139,7 +1139,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Livorno - ATA",
    "url": "https://www.ustli.it/usp_livorno/index.php/ata/interpelli?format=feed&type=rss",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 10,
@@ -1148,7 +1148,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Firenze - docenti",
    "url": "https://www.ust.fi.it/mese/interpelli/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -1157,7 +1157,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Firenze - ATA",
    "url": "https://www.ust.fi.it/mese/interpelli-ata/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 10,
@@ -1166,7 +1166,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Pistoia",
    "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -1175,7 +1175,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Prato",
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 30,
@@ -1184,7 +1184,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Siena - docenti",
    "url": "https://www.uspsi.it/uspsiena/interpelli-docenti/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 24,
@@ -1193,7 +1193,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Siena - ATA",
    "url": "https://www.uspsi.it/uspsiena/interpelli-ata/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 8,
@@ -1202,7 +1202,7 @@ window.INTERPELLI = {
   {
    "nome": "USP Grosseto",
    "url": "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni?format=feed&type=rss",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 9,
@@ -1211,7 +1211,7 @@ window.INTERPELLI = {
   {
    "nome": "IC Carrara e Paesi a Monte",
    "url": "https://www.iccarraraepaesiamonte.it/interpelli/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 138,
@@ -1220,7 +1220,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Marco Polo - Cattaneo (Cecina)",
    "url": "https://www.polocattaneo.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1229,7 +1229,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Buontalenti-Cappellini-Orlando (Livorno)",
    "url": "https://www.buontalenticappelliniorlando.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1238,7 +1238,7 @@ window.INTERPELLI = {
   {
    "nome": "ISIS Val di Cornia (Piombino)",
    "url": "https://www.isisvaldicornia.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1247,7 +1247,7 @@ window.INTERPELLI = {
   {
    "nome": "IS Niccolini-Palli (Livorno)",
    "url": "https://www.liceoniccolinipalli.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1256,7 +1256,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Vespucci-Colombo (Livorno)",
    "url": "https://www.vespuccicolombo.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1265,7 +1265,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Carducci-Volta-Pacinotti (Piombino)",
    "url": "https://carduccivoltapacinotti.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 19,
@@ -1274,7 +1274,7 @@ window.INTERPELLI = {
   {
    "nome": "Liceo Enriques (Livorno)",
    "url": "https://www.liceoenriques.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 10,
@@ -1283,7 +1283,7 @@ window.INTERPELLI = {
   {
    "nome": "ISIS Foresi (Portoferraio)",
    "url": "https://www.isisforesi.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1292,7 +1292,7 @@ window.INTERPELLI = {
   {
    "nome": "ITCG Cerboni (Portoferraio)",
    "url": "https://www.itcgcerboni.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1301,7 +1301,7 @@ window.INTERPELLI = {
   {
    "nome": "Liceo Fermi (Cecina)",
    "url": "https://www.fermicecina.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1310,7 +1310,7 @@ window.INTERPELLI = {
   {
    "nome": "ITIS Galilei (Livorno)",
    "url": "https://www.itisgalileilivorno.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1319,7 +1319,7 @@ window.INTERPELLI = {
   {
    "nome": "ISIS Mattei (Rosignano)",
    "url": "https://www.isismattei.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1328,7 +1328,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Marco Polo - Cattaneo (Cecina)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG21052",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 26,
@@ -1337,7 +1337,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Buontalenti-Cappellini-Orlando (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG26696",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 3,
@@ -1346,7 +1346,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ISIS Val di Cornia (Piombino)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG17817",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 13,
@@ -1355,7 +1355,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IS Niccolini-Palli (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG20715",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 18,
@@ -1364,7 +1364,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Vespucci-Colombo (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG26699",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 0,
@@ -1373,7 +1373,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Carducci-Volta-Pacinotti (Piombino)",
    "url": "https://nuvola.madisoft.it/feed/LIIS01100C/rss/1",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 54,
@@ -1382,7 +1382,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo Liceo Enriques (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS16711",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 6,
@@ -1391,7 +1391,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ISIS Foresi (Portoferraio)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS16132",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 13,
@@ -1400,7 +1400,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ITCG Cerboni (Portoferraio)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG17814",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 13,
@@ -1409,7 +1409,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo Liceo Fermi (Cecina)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS16712",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 19,
@@ -1418,7 +1418,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ITIS Galilei (Livorno)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG18323",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 35,
@@ -1427,7 +1427,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo ISIS Mattei (Rosignano)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG18325",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 167,
@@ -1436,7 +1436,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Cardarelli (La Spezia)",
    "url": "https://www.istitutocardarelli.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1445,7 +1445,7 @@ window.INTERPELLI = {
   {
    "nome": "Liceo Mazzini (La Spezia)",
    "url": "https://www.liceomazzini.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1454,7 +1454,7 @@ window.INTERPELLI = {
   {
    "nome": "IIS Einaudi-Chiodo (La Spezia)",
    "url": "https://www.einaudichiodo.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1463,16 +1463,16 @@ window.INTERPELLI = {
   {
    "nome": "IIS Parentucelli-Arzelà (Sarzana)",
    "url": "https://www.parentucelli-arzela.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": "ParseError: mismatched tag: line 93, column 2",
-   "errori_di_fila": 2,
+   "errori_di_fila": 3,
    "trovati": 20,
-   "rotta": false
+   "rotta": true
   },
   {
    "nome": "IIS Capellini-Sauro (La Spezia)",
    "url": "https://www.capellinisauro.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1481,7 +1481,7 @@ window.INTERPELLI = {
   {
    "nome": "Liceo Pacinotti (La Spezia)",
    "url": "https://www.liceopacinotti.edu.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 20,
@@ -1490,7 +1490,7 @@ window.INTERPELLI = {
   {
    "nome": "ITE Fossati-Da Passano (La Spezia)",
    "url": "https://www.fossatidapassano.it/feed/",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 19,
@@ -1499,7 +1499,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Cardarelli (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG18493",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 1,
@@ -1508,7 +1508,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo Liceo Mazzini (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS17120",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 21,
@@ -1517,7 +1517,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Einaudi-Chiodo (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG26033",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 16,
@@ -1526,7 +1526,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Parentucelli-Arzelà (Sarzana)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG27950",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 24,
@@ -1535,7 +1535,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo IIS Capellini-Sauro (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG26013",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 22,
@@ -1544,7 +1544,7 @@ window.INTERPELLI = {
   {
    "nome": "Albo Liceo Pacinotti (La Spezia)",
    "url": "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS16503",
-   "ultimo_controllo": "2026-11-28T21:45:34+00:00",
+   "ultimo_controllo": "2026-11-28T22:36:50+00:00",
    "errore": null,
    "errori_di_fila": 0,
    "trovati": 14,
