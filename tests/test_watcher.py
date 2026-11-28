@@ -23,11 +23,11 @@ class TestRss(unittest.TestCase):
         self.assertEqual(first["url"], "https://www.ustms.it/?p=9141")  # link breve, senza titolo
         self.assertEqual(first["data"], "2026-11-24")
 
-    def test_filter_keeps_a041_only(self):
-        kept = [i["titolo"] for i in self.items if filters.classes(f"{i['titolo']} {i['testo']}", RULES)]
-        self.assertIn("LUCCA – INTERPELLO PER SUPPLENZA A041- 16h settimanali", kept)
-        self.assertIn("I.T.C. ZACCAGNA: INTERPELLO CLASSE DI CONCORSO A041", kept)
-        self.assertNotIn("IC MORATTI-BONOMI: Interpello c.d.c. EEEE – sede Monzone", kept)
+    def test_filter_labels_every_class(self):
+        labels = {i["titolo"]: filters.classes(f"{i['titolo']} {i['testo']}", RULES) for i in self.items}
+        self.assertEqual(labels["LUCCA – INTERPELLO PER SUPPLENZA A041- 16h settimanali"], ["A041"])
+        self.assertEqual(labels["I.T.C. ZACCAGNA: INTERPELLO CLASSE DI CONCORSO A041"], ["A041"])
+        self.assertEqual(labels["IC MORATTI-BONOMI: Interpello c.d.c. EEEE – sede Monzone"], ["EEEE"])
 
 
 class TestHtml(unittest.TestCase):
@@ -75,8 +75,11 @@ class TestFilters(unittest.TestCase):
         self.assertEqual(c("Interpello ITP classe di concorso B-016"), ["B016"])
         self.assertEqual(c("Interpello assistente tecnico area AR02"), ["AR02"])
         self.assertEqual(c("Avviso supplenza Informatica"), ["informatica, classe da verificare"])
-        self.assertEqual(c("Interpello assistente tecnico area AR23"), [])
-        self.assertEqual(c("Interpello A040 elettronica"), [])
+        self.assertEqual(c("Interpello assistente tecnico area AR23"), ["AR23"])
+        self.assertEqual(c("Interpello A40 elettronica e A-041"), ["A041", "A040"])
+        self.assertEqual(c("Interpello sostegno ADSS e lingua AB24"), ["ADSS", "AB24"])
+        self.assertEqual(c("Interpello strumento AI55, tedesco AM2D, ITP BC02"), ["AI55", "AM2D", "BC02"])
+        self.assertEqual(c("Interpello collaboratore scolastico"), ["classe non indicata"])
         self.assertEqual(c("Esito interpello A041"), [])
         self.assertEqual(c("Orario lezioni A041"), [])
 

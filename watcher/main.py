@@ -9,7 +9,7 @@ from . import filters, sources
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / "site" / "interpelli.json"
-KEEP_DAYS = 60       # gli avvisi più vecchi spariscono dalla pagina
+KEEP_DAYS = 14       # gli avvisi più vecchi spariscono dalla pagina (gli interpelli scadono in pochi giorni)
 BROKEN_AFTER = 3     # errori di fila prima di segnare una fonte come rotta
 
 
@@ -74,7 +74,7 @@ def run():
                 continue
             # il titolo originale può contenere nomi (es. il docente da sostituire): non si salva.
             # Sul sito resta solo un titolo neutro + il link all'avviso ufficiale.
-            avviso = {"titolo": "Interpello " + ", ".join(labels), "url": it["url"],
+            avviso = {"titolo": "Interpello " + ", ".join(labels), "classi": labels, "url": it["url"],
                       "data": it["data"], "scadenza": it.get("scadenza"),
                       "fonte": src["name"], "provincia": src.get("province"), "visto_il": now}
             known[it["url"]] = avviso

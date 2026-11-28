@@ -26,6 +26,11 @@
   input, select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px;
                   background: var(--card); color: var(--text); }
   label.chk { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+  details.classi { flex-basis: 100%; }
+  details.classi summary { cursor: pointer; color: var(--muted); padding: 4px 0; }
+  #classi { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px; }
+  #classi label { display: flex; align-items: center; gap: 4px; font-size: .85rem; padding: 3px 8px;
+                  border: 1px solid var(--line); border-radius: 99px; background: var(--card); cursor: pointer; }
   ul { list-style: none; padding: 0; margin: 0; }
   .avviso { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
             padding: 12px 14px; margin-bottom: 8px; }
@@ -56,6 +61,7 @@
     <input type="search" id="q" placeholder="Cerca (classe di concorso, fonte…)" aria-label="Cerca">
     <select id="prov" aria-label="Provincia"><option value="">Tutte le province</option></select>
     <label class="chk"><input type="checkbox" id="nuovi"> Ultimi 2 giorni</label>
+    <details class="classi"><summary id="classi-tit">Classi: tutte</summary><div id="classi"></div></details>
   </div>
 
   <ul id="lista"></ul>
@@ -96,9 +102,22 @@
   for (const p of [...new Set(data.avvisi.map(a => a.provincia).filter(Boolean))].sort())
     $("prov").add(new Option(p, p));
 
+  // shortcut: gli avvisi salvati prima del campo "classi" hanno una classe sola nel titolo; sparisce da sola dopo 14 giorni
+  const cls = a => a.classi || [a.titolo.replace(/^Interpello /, "")];
+  // prima i codici in ordine, in fondo le etichette senza codice ("classe non indicata"...)
+  const tutte = [...new Set(data.avvisi.flatMap(cls))].sort((x, y) => (x.includes(" ") - y.includes(" ")) || x.localeCompare(y));
+  let scelte = [];
+  try { scelte = JSON.parse(localStorage.getItem("classi")) || []; } catch {}
+  $("classi").innerHTML = tutte.map(c =>
+    `<label><input type="checkbox" value="${esc(c)}" ${scelte.includes(c) ? "checked" : ""}> ${esc(c)}</label>`).join("");
+
   function render() {
     const q = $("q").value.trim().toLowerCase(), prov = $("prov").value, soloNuovi = $("nuovi").checked;
+    const sel = [...$("classi").querySelectorAll("input:checked")].map(i => i.value);
+    $("classi-tit").textContent = `Classi: ${sel.length ? sel.join(", ") : "tutte"}`;
+    try { localStorage.setItem("classi", JSON.stringify(sel)); } catch {}
     const list = data.avvisi.filter(a =>
+      (!sel.length || cls(a).some(c => sel.includes(c))) &&
       (!q || `${a.titolo} ${a.fonte}`.toLowerCase().includes(q)) &&
       (!prov || a.provincia === prov) &&
       (!soloNuovi || recent(a)));
@@ -118,7 +137,7 @@
       ${f.errore ? `<span class="err">${esc(f.errore)}</span>` : ""}
     </div>`).join("") || '<p class="empty">Nessuna fonte controllata.</p>';
 
-  ["q", "prov", "nuovi"].forEach(id => $(id).addEventListener("input", render));
+  ["q", "prov", "nuovi", "classi"].forEach(id => $(id).addEventListener("input", render));
   render();
 </script>
 </body>
