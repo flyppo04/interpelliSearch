@@ -76,9 +76,11 @@
   url: https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni?format=feed&type=rss
   province: GR
 
+# feed e non la pagina /interpelli/: quella è un elenco fatto a mano, senza date, con link troncati e vecchi
 - name: IC Carrara e Paesi a Monte
-  type: html
-  url: https://www.iccarraraepaesiamonte.it/interpelli/
+  type: rss
+  url: https://www.iccarraraepaesiamonte.it/feed/
+  pages: 2      # 10 articoli per pagina, circa 17 giorni: 2 pagine coprono bene i 14 giorni
   province: MS
 
 # Scuole superiori della provincia di Livorno: dal 22/10/2026 l'USP pubblica gli interpelli

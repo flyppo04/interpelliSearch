@@ -60,17 +60,15 @@ def run():
         items, status = _check(src, prev_status.get(src["name"], {}), now)
         statuses.append(status)
         for it in items:
-            if it["url"] in known and known[it["url"]]["data"]:
+            if it["url"] in known:
                 continue
             labels = filters.classes(f"{it['titolo']} {it['testo']}", rules)
             if not labels:
                 continue
             if not it["data"]:  # fonti html: la data si legge dalla pagina dell'avviso
                 it["data"] = sources.page_date(it["url"], src.get("render"))
-            if it["url"] in known:  # già in pagina, mancava solo la data
-                known[it["url"]]["data"] = it["data"]
-                continue
-            if it["data"] and it["data"] < cutoff:  # avviso vecchio: non è una novità
+            # senza data (o link che non si apre) non si sa se è vecchio: non si mostra
+            if not it["data"] or it["data"] < cutoff:
                 continue
             # il titolo originale può contenere nomi (es. il docente da sostituire): non si salva.
             # Sul sito resta solo un titolo neutro + il link all'avviso ufficiale.
@@ -80,8 +78,8 @@ def run():
             known[it["url"]] = avviso
             new.append(avviso)
 
-    avvisi = [a for a in known.values() if (a["data"] or a["visto_il"][:10]) >= cutoff]
-    avvisi.sort(key=lambda a: a["data"] or a["visto_il"][:10], reverse=True)
+    avvisi = [a for a in known.values() if a["data"] and a["data"] >= cutoff]
+    avvisi.sort(key=lambda a: a["data"], reverse=True)
     _save({"aggiornato": now, "avvisi": avvisi, "fonti": statuses})
 
     for s in statuses:

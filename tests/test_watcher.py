@@ -87,5 +87,50 @@ class TestFilters(unittest.TestCase):
         self.assertTrue(filters.classes("qualsiasi cosa", {}))
 
 
+class TestPageDate(unittest.TestCase):
+    def test_formats(self):
+        d = lambda html: (m := sources._DATE.search(html)) and m.group(1)
+        self.assertEqual(d('<meta property="article:published_time" content="2026-11-20T08:58:39+00:00" />'), "2026-11-20")
+        self.assertEqual(d('<meta name="DC.date" content="2026-05-21">'), "2026-05-21")  # tema "Design Scuole"
+        self.assertEqual(d('{"datePublished": "2026-11-02T10:00"}'), "2026-11-02")
+        self.assertEqual(d('<time class="x" datetime="2026-11-03">3 nov</time>'), "2026-11-03")
+        self.assertIsNone(d("<p>Pubblicato: 21.05.2026</p>"))
+
+
+class TestRun(unittest.TestCase):
+    """Cosa finisce sul sito: casi veri visti su una fonte html (link rotti, avvisi vecchi senza data nell'elenco)."""
+
+    def test_only_dated_recent_items(self):
+        import json, tempfile
+        from datetime import date, timedelta
+        from unittest import mock
+        from watcher import main
+        today, old = date.today().isoformat(), (date.today() - timedelta(days=30)).isoformat()
+        site = "https://scuola.example.it/"
+        items = [
+            {"titolo": "Interpello A041", "url": site + "nuovo/", "data": None, "testo": ""},
+            {"titolo": "Interpello A040", "url": site + "vecchio/", "data": None, "testo": ""},
+            {"titolo": "Interpello BC02", "url": site + "troncato-…/", "data": None, "testo": ""},
+            {"titolo": "Interpello A040", "url": site + "?p=6279&preview=true", "data": None, "testo": ""},
+            {"titolo": "Interpello EEEE", "url": site + "rss/", "data": today, "testo": ""},
+            {"titolo": "Orario lezioni", "url": site + "orario/", "data": today, "testo": ""},
+        ]
+        dates = {site + "nuovo/": today, site + "vecchio/": old}  # gli altri: pagina illeggibile o 404
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "interpelli.json"
+            # stato precedente con un avviso salvato senza data dalla versione di prima: deve sparire
+            out.write_text(json.dumps({"avvisi": [{"titolo": "Interpello AM56", "classi": ["AM56"], "url": site + "x/",
+                                                   "data": None, "visto_il": today + "T08:00:00+00:00"}], "fonti": []}))
+            yamls = {"filters.yaml": RULES, "sources.yaml": [{"name": "Scuola", "type": "html", "url": site, "province": "MS"}]}
+            with mock.patch.object(main, "OUTPUT", out), mock.patch.object(main, "_yaml", yamls.get), \
+                 mock.patch.object(sources, "read", return_value=items), \
+                 mock.patch.object(sources, "page_date", side_effect=lambda url, render=None: dates.get(url)), \
+                 mock.patch("builtins.print"):
+                main.run()
+            saved = json.loads(out.read_text(encoding="utf-8"))["avvisi"]
+        self.assertEqual([(a["url"], a["classi"], a["data"]) for a in saved],
+                         [(site + "nuovo/", ["A041"], today), (site + "rss/", ["EEEE"], today)])
+
+
 if __name__ == "__main__":
     unittest.main()
