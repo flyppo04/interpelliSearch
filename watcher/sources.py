@@ -91,9 +91,14 @@ def read(source):
         # pages: N -> legge anche le pagine precedenti del feed WordPress (?paged=2, 3...)
         url = source["url"] if n == 1 else source["url"] + ("&" if "?" in source["url"] else "?") + f"paged={n}"
         try:
-            items += parser(download(url), source["url"])
+            body = download(url)
+            items += parser(body, source["url"])
         except urllib.error.HTTPError as e:
             if n > 1 and e.code == 404:  # il feed ha meno pagine di quelle richieste
                 break
             raise
+        except ET.ParseError as e:  # di solito una pagina html al posto del feed (es. blocco anti-bot): dire quale
+            title = re.search(rb"<title[^>]*>(.*?)</title>", body, re.S | re.I)
+            title = _clean(title[1][:100].decode("utf-8", "replace")) if title else body[:60].decode("utf-8", "replace")
+            raise ValueError(f"non è un feed ({e}), pagina ricevuta: {title!r} [{url}]") from e
     return items
