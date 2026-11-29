@@ -135,3 +135,10 @@
 - {name: "Albo IIS Parentucelli-Arzelà (Sarzana)", type: rss, url: "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG27950", province: SP}
 - {name: "Albo IIS Capellini-Sauro (La Spezia)", type: rss, url: "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG26013", province: SP}
 - {name: "Albo Liceo Pacinotti (La Spezia)", type: rss, url: "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SS16503", province: SP}
+
+# Lucca: dal 28/11/2026 il feed dell'USP risponde agli IP di GitHub Actions con la verifica anti-bot di
+# Imunify360 ("One moment, please...", firma wsidchk); da IP di casa funziona. Si lascia: torna da sola se si sblocca.
+# Verificate il 29/11/2026 le 14 superiori della provincia (feed + albi): quasi nessuna pubblica interpelli,
+# li manda all'USP. Unica con interpelli propri nel feed del sito: Galilei-Artiglio.
+- {name: "IIS Galilei-Artiglio (Viareggio)", type: rss, url: "https://www.iisgalileiartiglio.edu.it/feed/", pages: 2, province: LU}
+- {name: "Albo IIS Galilei-Artiglio (Viareggio)", type: rss, url: "https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG27753", province: LU}

@@ -132,7 +132,7 @@
 
   $("fonti").innerHTML = data.fonti.map(f => `
     <div class="fonte ${f.rotta ? "ko" : ""}">
-      ${f.rotta ? "✗" : f.errore ? "!" : "✓"} <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nome)}</a>
+      ${f.rotta ? "✗" : f.errore ? "!" : "✓"} <a href="${esc(f.pagina || f.url)}" target="_blank" rel="noopener">${esc(f.nome)}</a>
       — ${f.trovati} elementi letti
       ${f.errore ? `<span class="err">${esc(f.errore)}</span>` : ""}
     </div>`).join("") || '<p class="empty">Nessuna fonte controllata.</p>';

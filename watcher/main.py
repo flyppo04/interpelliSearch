@@ -30,9 +30,20 @@ def _save(data):
     OUTPUT.with_suffix(".js").write_text(f"window.INTERPELLI = {text};\n", encoding="utf-8")
 
 
+def _page(url):
+    """Pagina da aprire nel browser al posto del feed (il feed nel browser si scarica e basta)."""
+    if url.endswith("/feed/"):                      # WordPress
+        return url[:-len("feed/")]
+    if "format=feed" in url:                        # Joomla
+        return url.split("?")[0]
+    if "/albopretorio/api/public/atti/rss/" in url:  # Argo
+        return "https://www.portaleargo.it/albopretorio/online/#/?customerCode=" + url.rsplit("/", 1)[1]
+    return url
+
+
 def _check(src, prev, now):
     """Legge una fonte e restituisce (avvisi_trovati, stato_della_fonte)."""
-    status = {"nome": src["name"], "url": src["url"], "ultimo_controllo": now, "errore": None}
+    status = {"nome": src["name"], "url": src["url"], "pagina": _page(src["url"]), "ultimo_controllo": now, "errore": None}
     try:
         items = sources.read(src)
     except Exception as e:  # una fonte rotta non deve fermare le altre

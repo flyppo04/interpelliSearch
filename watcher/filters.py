@@ -6,7 +6,8 @@ CODE = re.compile(r"\b(a\d{2,3}|a[a-z]\d{2}|a[a-z]2[a-z]|b\d{2,3}|b[a-z]\d{2}|ad
 
 
 def _norm(text):
-    return " ".join(text.lower().replace("-", "").split())
+    # "A-041" -> "a041", ma "A040-SCIENZE" -> "a040 scienze" (altrimenti il codice non è più una parola a sé)
+    return " ".join(re.sub(r"-(?=\d)", "", text.lower()).replace("-", " ").split())
 
 
 def _code(c):

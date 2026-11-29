@@ -77,6 +77,7 @@ class TestFilters(unittest.TestCase):
         self.assertEqual(c("Avviso supplenza Informatica"), ["informatica, classe da verificare"])
         self.assertEqual(c("Interpello assistente tecnico area AR23"), ["AR23"])
         self.assertEqual(c("Interpello A40 elettronica e A-041"), ["A041", "A040"])
+        self.assertEqual(c("Interpello classe di concorso A040-SCIENZE E TECNOLOGIE ELETTRICHE"), ["A040"])
         self.assertEqual(c("Interpello sostegno ADSS e lingua AB24"), ["ADSS", "AB24"])
         self.assertEqual(c("Interpello strumento AI55, tedesco AM2D, ITP BC02"), ["AI55", "AM2D", "BC02"])
         self.assertEqual(c("Interpello collaboratore scolastico"), ["classe non indicata"])
@@ -95,6 +96,17 @@ class TestPageDate(unittest.TestCase):
         self.assertEqual(d('{"datePublished": "2026-11-02T10:00"}'), "2026-11-02")
         self.assertEqual(d('<time class="x" datetime="2026-11-03">3 nov</time>'), "2026-11-03")
         self.assertIsNone(d("<p>Pubblicato: 21.05.2026</p>"))
+
+
+class TestSourcePage(unittest.TestCase):
+    def test_human_page_instead_of_feed(self):
+        from watcher.main import _page
+        self.assertEqual(_page("https://usp.example.it/category/interpelli/feed/"), "https://usp.example.it/category/interpelli/")
+        self.assertEqual(_page("https://usp.example.it/index.php/docenti/interpelli?format=feed&type=rss"),
+                         "https://usp.example.it/index.php/docenti/interpelli")
+        self.assertEqual(_page("https://generale.portaleargo.it/albopretorio/api/public/atti/rss/SG12345"),
+                         "https://www.portaleargo.it/albopretorio/online/#/?customerCode=SG12345")
+        self.assertEqual(_page("https://nuvola.madisoft.it/feed/XX/rss/1"), "https://nuvola.madisoft.it/feed/XX/rss/1")
 
 
 class TestRun(unittest.TestCase):
