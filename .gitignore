@@ -1,3 +1,6 @@
 __pycache__/
 .venv/
 .claude/
+
+# note di contesto per Claude: restano solo in locale
+CLAUDE.md
