@@ -3,9 +3,8 @@
 name: Controllo interpelli
 
 on:
-  schedule:                           # GitHub ragiona in UTC: due orari, uno per stagione
-    - cron: "40 5,10,15,19 * * *"     # ora legale: 7:40 12:40 17:40 21:40 in Italia
-    - cron: "40 6,11,16,20 * * *"     # ora solare: stessi orari
+  schedule:                           # orari in UTC. Un solo cron: GitHub ritarda e a volte cancella gli avvii,
+    - cron: "40 6,11,16,20 * * *"     # quindi ognuno va usato. Inverno 7:40 12:40 17:40 21:40, estate un'ora dopo
   workflow_dispatch:                  # pulsante "Run workflow" nella scheda Actions
   push:
     branches: [main]                  # ripubblica il sito quando modifichi il codice
@@ -20,21 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  orario:
-    runs-on: ubuntu-latest
-    outputs:
-      salta: ${{ steps.ora.outputs.salta }}
-    steps:
-      - id: ora
-        name: Tiene solo il cron della stagione giusta
-        run: |
-          if [ "${{ github.event_name }}" != "schedule" ]; then exit 0; fi
-          if [ "$(TZ=Europe/Rome date +%z)" = "+0200" ]; then giusto="40 5,10,15,19 * * *"; else giusto="40 6,11,16,20 * * *"; fi
-          if [ "${{ github.event.schedule }}" != "$giusto" ]; then echo "salta=true" >> "$GITHUB_OUTPUT"; fi
-
   controllo:
-    needs: orario
-    if: needs.orario.outputs.salta != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

@@ -52,7 +52,8 @@ e rispettano `robots.txt`.
 
 ## Online con GitHub (Actions + Pages)
 
-Il workflow `.github/workflows/check.yml` controlla le fonti alle 7:40, 12:40, 17:40 e 21:40 (ora italiana),
+Il workflow `.github/workflows/check.yml` controlla le fonti alle 7:40, 12:40, 17:40 e 21:40 (ora italiana d'inverno, un'ora dopo d'estate;
+GitHub può ritardare o saltare qualche avvio),
 salva `site/interpelli.json` nella repo e pubblica la cartella `site/` su GitHub Pages.
 
 Una sola impostazione da fare nella repo: *Settings → Pages → Build and deployment → Source: **GitHub Actions***.
